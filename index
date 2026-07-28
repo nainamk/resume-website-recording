@@ -1,0 +1,188 @@
+git checkout -b resume-website-project
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional résumé of Anayah Noor, an Information Systems student and IT support professional.">
+  <title>Anayah Noor | Professional Résumé</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip link and page header -->
+  <a class="skip-link" href="#resume-content">Skip to résumé content</a>
+
+  <header class="resume-header">
+    <div class="page-container header-content">
+      <div>
+        <p class="eyebrow">Professional Résumé</p>
+        <h1>Anayah Noor</h1>
+        <p class="professional-title">Information Systems &amp; IT Support Professional</p>
+      </div>
+
+      <address class="contact-card" aria-label="Contact information">
+        <span>Brooklyn, New York</span>
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+        <a href="tel:+10000000000">(000) 000-0000</a>
+        <a href="https://github.com/nainamk">GitHub: nainamk</a>
+      </address>
+    </div>
+  </header>
+
+  <!-- Main résumé content -->
+  <main id="resume-content" class="page-container resume-layout">
+    <div class="main-column">
+      <!-- Professional summary -->
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Professional Summary</h2>
+        <p>
+          Information Systems student with hands-on experience supporting healthcare
+          technology and administrative operations. Skilled in workstation setup,
+          hardware and software troubleshooting, network-connected devices, security
+          cameras, and user support. Seeking an opportunity to combine technical
+          problem-solving, organization, and communication in an IT or information
+          systems role.
+        </p>
+      </section>
+
+      <!-- Work experience -->
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Work Experience</h2>
+
+        <article class="entry">
+          <div class="entry-heading">
+            <div>
+              <h3>Information Systems Intern</h3>
+              <p class="organization">New York Medical and Vascular Care · Brooklyn, NY</p>
+            </div>
+            <p class="date-range">
+              <time datetime="2026-01">January 2026</time>–Present
+            </p>
+          </div>
+          <ul>
+            <li>Configure employee workstations, software, printers, scanners, and user accounts for daily clinical operations.</li>
+            <li>Troubleshoot hardware, software, and network connectivity issues while providing clear support to employees.</li>
+            <li>Install and maintain security cameras, device connections, and office technology across the workplace.</li>
+            <li>Document technical work and verify that newly installed equipment operates securely and reliably.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-heading">
+            <div>
+              <h3>Administrative Assistant</h3>
+              <p class="organization">New York Cancer &amp; Blood Specialists · New York, NY</p>
+            </div>
+            <p class="date-range">
+              <time datetime="2024">2024</time>–Present
+            </p>
+          </div>
+          <ul>
+            <li>Coordinate schedules, patient information, and administrative requests in a fast-paced healthcare environment.</li>
+            <li>Maintain accurate records and communicate professionally with patients, providers, and internal departments.</li>
+            <li>Support daily office workflows by prioritizing requests and resolving scheduling or documentation concerns.</li>
+            <li>Protect confidential information while following organizational procedures and service standards.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Academic and technical projects -->
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+
+        <article class="entry project-entry">
+          <h3>Healthcare IT Infrastructure Capstone</h3>
+          <p class="project-tools">Workstation Setup · Networking · Security Cameras · Technical Support</p>
+          <p>
+            Planned and documented improvements to a medical office’s technology
+            environment. Installed and tested workstations, network-connected printers
+            and scanners, employee ID equipment, and security cameras to create a
+            functional and secure workplace.
+          </p>
+        </article>
+
+        <article class="entry project-entry">
+          <h3>Hotel Management Database</h3>
+          <p class="project-tools">SQL · Database Design · ER Diagrams · Data Modeling</p>
+          <p>
+            Designed a relational database for hotels, rooms, guests, staff,
+            reservations, payments, keys, and records. Defined primary and foreign
+            keys, established one-to-many relationships, inserted sample data, and
+            created SQL queries for business information.
+          </p>
+        </article>
+      </section>
+    </div>
+
+    <aside class="side-column" aria-label="Skills, education, and certifications">
+      <!-- Skills -->
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+
+        <h3 class="skill-category">Technical Support</h3>
+        <ul class="compact-list">
+          <li>Hardware troubleshooting</li>
+          <li>Software installation</li>
+          <li>Workstation configuration</li>
+          <li>Printers and scanners</li>
+          <li>Network connectivity</li>
+        </ul>
+
+        <h3 class="skill-category">Web &amp; Data</h3>
+        <ul class="compact-list">
+          <li>HTML and CSS</li>
+          <li>SQL</li>
+          <li>Database design</li>
+          <li>Java fundamentals</li>
+        </ul>
+
+        <h3 class="skill-category">Professional</h3>
+        <ul class="compact-list">
+          <li>Customer service</li>
+          <li>Communication</li>
+          <li>Organization</li>
+          <li>Records management</li>
+        </ul>
+      </section>
+
+      <!-- Education -->
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <article class="side-entry">
+          <h3>B.S. Information Systems</h3>
+          <p>Brooklyn College</p>
+          <p>Brooklyn, New York</p>
+          <p>Expected <time datetime="2026-08">August 2026</time></p>
+        </article>
+      </section>
+
+      <!-- Certifications -->
+      <section aria-labelledby="certifications-heading">
+        <h2 id="certifications-heading">Certifications</h2>
+        <ul class="compact-list">
+          <li>Google Cybersecurity Certificate</li>
+          <li>EC-Council Ethical Hacking</li>
+        </ul>
+      </section>
+
+      <!-- Languages -->
+      <section aria-labelledby="languages-heading">
+        <h2 id="languages-heading">Languages</h2>
+        <ul class="compact-list">
+          <li>English</li>
+          <li>Urdu</li>
+          <li>Punjabi</li>
+          <li>Hindi</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <!-- Page footer -->
+  <footer class="resume-footer">
+    <div class="page-container">
+      <p>Professional résumé of Anayah Noor</p>
+    </div>
+  </footer>
+</body>
+</html>
